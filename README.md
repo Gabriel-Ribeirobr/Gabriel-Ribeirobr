@@ -25,7 +25,7 @@ Estudante de desenvolvimento web, apaixonado por criar sites simples, acessívei
 
 ## Vamos conversar?
 
-- 💼 [LinkedIn](https://www.linkedin.com/in/GabrielDeAraujoRibeiro)
+- 💼 [LinkedIn](https://www.linkedin.com/in/gabriel-de-araujo-ribeiro-127450415/)
 - 🌐 [Portfólio](https://Gabriel-Ribeirobr.github.io/portfolio/)
 - ✉️ GabrielRibeirow07@gmail.com
 
